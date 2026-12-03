@@ -117,5 +117,5 @@ ShellingModel >> numberOfHappyTurtles [
 ShellingModel >> step [
 
 	<control>
-	(self shuffled: self agents) do: #step
+	self askAll: self agents toDo: #step
 ]
