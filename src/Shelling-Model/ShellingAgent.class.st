@@ -46,7 +46,7 @@ ShellingAgent >> move [
 { #category : 'as yet unclassified' }
 ShellingAgent >> numberOfSimilarNeighbours [
 
-	^ (self similarAgentsWithinRadius: 1) size
+	^ (self neighboursOfClass: self class) size
 ]
 
 { #category : 'as yet unclassified' }

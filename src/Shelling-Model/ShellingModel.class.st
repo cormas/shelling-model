@@ -27,18 +27,6 @@ ShellingModel class >> prefix [
 	^ 'Shelling'
 ]
 
-{ #category : 'parameters' }
-ShellingModel >> density [
-	<parameterFloatMin: 0 max: 1 default: 0.95>
-	^ density
-]
-
-{ #category : 'parameters' }
-ShellingModel >> density: anObject [
-
-	density := anObject
-]
-
 { #category : 'charts' }
 ShellingModel >> chartHappiness [
 	"How many agents are happy with their neighbours, turtles and frogs alike?"
@@ -60,6 +48,18 @@ ShellingModel >> chartHappiness [
 				   color: (Color fromHexString: '00B44C');
 				   yourself);
 		  yourself
+]
+
+{ #category : 'parameters' }
+ShellingModel >> density [
+	<parameterFloatMin: 0 max: 1 default: 0.95>
+	^ density
+]
+
+{ #category : 'parameters' }
+ShellingModel >> density: anObject [
+
+	density := anObject
 ]
 
 { #category : 'init' }
